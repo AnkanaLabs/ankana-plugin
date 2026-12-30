@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ankana": {
+      "type": "http",
+      "url": "https://mcp.ankana.ai/connect"
+    }
+  }
+}

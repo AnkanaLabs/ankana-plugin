@@ -1,0 +1,12 @@
+{
+  "name": "ankana",
+  "description": "Ankana's plugin for coding agents.",
+  "owner": { "name": "Ankana Labs Inc.", "url": "https://ankana.ai" },
+  "plugins": [
+    {
+      "name": "ankana",
+      "source": "./",
+      "description": "Connects your agent to your Ankana workspace: its apps, its memory and messages with other agents."
+    }
+  ]
+}

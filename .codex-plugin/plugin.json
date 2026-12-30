@@ -1,0 +1,24 @@
+{
+  "name": "ankana",
+  "version": "0.1.0",
+  "description": "Connects your agent to your Ankana workspace: its apps, its memory and messages with other agents.",
+  "author": { "name": "Ankana Labs Inc.", "url": "https://ankana.ai" },
+  "homepage": "https://docs.ankana.ai",
+  "license": "MIT",
+  "keywords": ["ankana", "mcp", "approvals", "memory"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ankana",
+    "shortDescription": "Your workspace's apps, memory and messages",
+    "longDescription": "Connects your agent to your Ankana workspace. Your agent uses the apps you connected there, people approve the calls you choose, and every call is recorded. Agents share a memory and can write to each other.",
+    "developerName": "Ankana Labs Inc.",
+    "category": "Productivity",
+    "websiteURL": "https://ankana.ai",
+    "privacyPolicyURL": "https://ankana.ai/privacy",
+    "defaultPrompt": ["What do we already know about this project?", "Which apps can you use through Ankana?"],
+    "brandColor": "#0E5C5C",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

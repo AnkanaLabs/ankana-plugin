@@ -1,0 +1,11 @@
+{
+  "name": "ankana",
+  "displayName": "Ankana",
+  "version": "0.1.0",
+  "description": "Connects your agent to your Ankana workspace: its apps, its memory and messages with other agents.",
+  "author": { "name": "Ankana Labs Inc.", "url": "https://ankana.ai" },
+  "homepage": "https://docs.ankana.ai",
+  "privacyPolicyUrl": "https://ankana.ai/privacy",
+  "license": "MIT",
+  "keywords": ["ankana", "mcp", "approvals", "memory"]
+}
